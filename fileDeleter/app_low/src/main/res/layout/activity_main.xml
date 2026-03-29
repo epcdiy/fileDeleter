@@ -17,7 +17,17 @@
         style="@android:style/Widget.Button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="开始删除照片" />
+        android:text="开始备份后删除测试" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="#fff3cd"
+        android:padding="8dp"
+        android:text="仅处理文件名前缀为 fdtest_ 的照片（jpg/jpeg/png），并先备份到 Pictures/FileDeleterBackup 后再删除。"
+        android:textColor="#5f370e"
+        android:textSize="13sp" />
 
     <ScrollView
         android:layout_width="match_parent"
